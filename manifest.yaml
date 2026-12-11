@@ -30,7 +30,7 @@ lifecycle:
 # Declarative model-provider contribution. The kernel reads this block at
 # manifest-load (before any plugin activates) and registers OpenAI into the
 # LlmProviderCatalog + the dynamic model overlay. The API key is set centrally
-# on the admin Providers page (vault key `provider:openai/api_key`), exactly
+# on the Providers page of idaria Admin (vault key `provider:openai/api_key`), exactly
 # like the built-in OpenAI provider — NOT via per-plugin setup secrets, because
 # the agent runtime reads the key from its own (shared) vault scope.
 llm_provider:
@@ -134,7 +134,7 @@ playbook:
   when_to_use: |
     Installiere diesen Provider, um OpenAI-Modelle (GPT-5.5 / GPT-5.4 /
     GPT-5.4 mini / GPT-5.4 nano) als Modell für Agenten, Helfer oder die Faktenprüfung
-    auszuwählen. Nach der Installation den API-Key auf der Admin-Providers-Seite
+    auszuwählen. Nach der Installation den API-Key auf der Providers-Seite in idaria Admin
     hinterlegen und OpenAI dem gewünschten Plugin (z.B. der Agentenlaufzeit) zuweisen.
 
 permissions:
