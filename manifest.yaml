@@ -133,10 +133,10 @@ setup:
 
 playbook:
   when_to_use: |
-    Installiere diesen Provider, um OpenAI-Modelle (GPT-5.5 / GPT-5.4 /
-    GPT-5.4 mini / GPT-5.4 nano) als Modell für Agenten, Helfer oder die Faktenprüfung
-    auszuwählen. Nach der Installation den API-Key auf der Providers-Seite in idaria Admin
-    hinterlegen und OpenAI dem gewünschten Plugin (z.B. der Agentenlaufzeit) zuweisen.
+    Installiere diesen Provider, um OpenAI-Modelle (GPT) als Modell für Agenten, Helfer
+    oder die Faktenprüfung auszuwählen. Nach der Installation den API-Key auf der
+    Providers-Seite in idaria Admin hinterlegen und ein OpenAI-Modell den gewünschten
+    Agenten, Helfern oder der Faktenprüfung zuweisen.
 
 permissions:
   memory:
