@@ -5,12 +5,12 @@
  * code: the kernel reads the `llm_provider` block from this plugin's
  * `manifest.yaml` at manifest-load time and registers OpenAI (id, baseURL,
  * models, quirks) into the kernel-owned `LlmProviderCatalog` BEFORE any plugin
- * activates. That ordering is what lets the orchestrator resolve an OpenAI
+ * activates. That ordering is what lets the agent runtime resolve an OpenAI
  * provider at its own activation regardless of plugin load order.
  *
  * `activate()` therefore only performs an optional sanity log — the provider is
- * already live by the time we get here. The operator supplies the API key via
- * the admin Providers page (vault key `provider:openai/api_key`).
+ * already live by the time we get here. The administrator supplies the API key via
+ * the Providers page of idaria Admin (vault key `provider:openai/api_key`).
  */
 import type { PluginContext } from '@idaria/plugin-api';
 
@@ -23,7 +23,7 @@ export async function activate(
 ): Promise<OpenAIPluginHandle> {
   ctx.log(
     '[plugin-llm-openai] active — OpenAI provider declared in manifest; ' +
-      'set the API key on the admin Providers page (provider:openai/api_key).',
+      'set the API key on the Providers page of idaria Admin (provider:openai/api_key).',
   );
   return {
     async close(): Promise<void> {
